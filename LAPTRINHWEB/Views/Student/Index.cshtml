@@ -1,0 +1,30 @@
+﻿@model LAPTRINHWEB.Models.StudentModel
+
+<div class="container mt-4">
+    <h2 class="text-primary text-center">Đăng ký chuyên ngành CNTT</h2>
+    <form asp-action="ShowKQ" method="post" class="shadow p-4 rounded bg-light">
+        <div class="mb-3">
+            <label class="form-label">MSSV</label>
+            <input asp-for="MSSV" class="form-control" placeholder="Nhập MSSV" required />
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Họ tên</label>
+            <input asp-for="HoTen" class="form-control" placeholder="Nhập họ tên" required />
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Điểm trung bình</label>
+            <input asp-for="DiemTB" type="number" step="0.1" class="form-control" required />
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Chuyên ngành</label>
+            <select asp-for="ChuyenNganh" class="form-select">
+                <option value="CNPM">Công nghệ phần mềm</option>
+                <option value="HTTT">Hệ thống thông tin</option>
+                <option value="ANM">An ninh mạng</option>
+                <option value="TTNT">Trí tuệ nhân tạo</option>
+                <option value="MMT">Mạng máy tính</option>
+            </select>
+        </div>
+        <button type="submit" class="btn btn-success w-100">Đăng ký</button>
+    </form>
+</div>

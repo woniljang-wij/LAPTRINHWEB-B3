@@ -22,5 +22,11 @@ namespace LAPTRINHWEB.Controllers
 
             return View(student);
         }
+
+        public IActionResult List()
+        {
+            return View(listStudents);
+        }
     }
 }
+
